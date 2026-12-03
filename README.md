@@ -60,11 +60,11 @@ researcher, 💻 developer, 🕷️ geek.
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Homebrew: Brewfile installs more than brew packages](https://proinsias.github.io/til/homebrew-brewfile-supports-more-package-types/)
 - [Claude: Use multiple accounts on one machine](https://proinsias.github.io/til/use-multiple-claude-accounts-with-mise/)
 - [Using Stoicism to thrive as an IC Data Scientist](https://proinsias.github.io/stoicism/stoic-ic-ds/)
 - [Culture turns strategy into action](https://proinsias.github.io/healthcare/culture-turns-strategy-into-action/)
 - [Python: How uv got so fast](https://proinsias.github.io/til/how-uv-got-so-fast/)
-- [Stoicism and the pursuit of a good life](https://proinsias.github.io/stoicism/stoicism-and-the-pursuit-of-a-good-life/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📫 Contact Info
