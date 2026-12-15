@@ -60,11 +60,11 @@ researcher, 💻 developer, 🕷️ geek.
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [apfel: Summarize a file](https://proinsias.github.io/til/apfel-summarize-a-file/)
+- [macOS: Reset privacy permissions with tccutil](https://proinsias.github.io/til/macos-reset-privacy-permissions-with-tccutil/)
 - [How to enable post-quantum SSH key exchange on macOS](https://proinsias.github.io/posts/how-to-enable-post-quantum-ssh-key-exchange-on-macos/)
 - [How to find and upgrade SSH and PGP keys](https://proinsias.github.io/posts/how-to-find-and-upgrade-ssh-and-pgp-keys/)
 - [ssh-add: Store the passphrase in the macOS Keychain](https://proinsias.github.io/til/ssh-add-store-passphrase-in-macos-keychain/)
-- [Git: Nudge a stuck pull request](https://proinsias.github.io/til/git-nudge-a-stuck-pull-request/)
-- [Homebrew: Brewfile installs more than brew packages](https://proinsias.github.io/til/homebrew-brewfile-supports-more-package-types/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📫 Contact Info
