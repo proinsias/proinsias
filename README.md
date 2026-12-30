@@ -56,11 +56,11 @@ And others.
 ## 📝 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [apfel: Summarize a file](https://proinsias.github.io/til/apfel-summarize-a-file/)
-- [macOS: Reset privacy permissions with tccutil](https://proinsias.github.io/til/macos-reset-privacy-permissions-with-tccutil/)
-- [How to enable post-quantum SSH key exchange on macOS](https://proinsias.github.io/posts/how-to-enable-post-quantum-ssh-key-exchange-on-macos/)
-- [How to find and upgrade SSH and PGP keys](https://proinsias.github.io/posts/how-to-find-and-upgrade-ssh-and-pgp-keys/)
-- [ssh-add: Store the passphrase in the macOS Keychain](https://proinsias.github.io/til/ssh-add-store-passphrase-in-macos-keychain/)
+- [Claude Code: Revoke an MCP server’s tokens before removing it](https://proinsias.github.io/til/claude-code-revoke-mcp-tokens-before-removing/)
+- [macOS: Speed up Mail by vacuuming its index](https://proinsias.github.io/til/macos-speed-up-mail-by-vacuuming-its-index/)
+- [mise: Load secrets into your shell with _.source](https://proinsias.github.io/til/mise-load-secrets-into-your-shell/)
+- [Docker: Reach the host from a container on Linux](https://proinsias.github.io/til/docker-reach-the-host-from-a-container-on-linux/)
+- [Git: Ignore local edits to a tracked file](https://proinsias.github.io/til/git-ignore-local-edits-to-a-tracked-file/)
 <!-- BLOG-POST-LIST:END -->
 
 [All posts on proinsias.github.io →](https://proinsias.github.io/posts/)
